@@ -1,0 +1,6 @@
+{
+  "name": "The BEAMS Academy Shahdadkot",
+  "description": "Pre-Entrance & Coaching Centre in Shahdadkot offering IX-XII Pre-Engineering & Pre-Medical, KG to Class 8 tuition, and scholarship crash courses with dedicated evening classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
